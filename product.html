@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product — Sushi House</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <div class="logo">寿</div>
+      <div>
+        <div>Sushi House</div>
+        <div style="font-size:12px;color:#777;font-weight:700;">Fresh • Fast • Classic</div>
+      </div>
+    </a>
+
+    <nav>
+      <a href="index.html#rolls">Menu</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="location.html">Location</a>
+      <a href="contacts.html">Contacts</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="pill" href="cart.html">
+        <span style="font-weight:900;color:var(--red2);">Cart 🛒</span>
+        <span id="cartCount" class="badge">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" style="padding: 18px 0 28px;">
+  <div class="card-surface" style="margin-bottom:14px;">
+    <div class="row">
+      <a class="btn btn-ghost btn-small" href="index.html">← Back to shopping</a>
+      <a class="btn btn-primary btn-small" href="cart.html">Go to cart</a>
+    </div>
+  </div>
+
+  <div class="product-page" id="productWrap"></div>
+</main>
+
+<footer>
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Sushi House. All rights reserved.</div>
+        <div class="footer-links">
+          <a href="index.html#rolls">Menu</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contacts.html">Contacts</a>
+          <a href="location.html">Location</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/eewqwweee/" class="social"
+            >Instagram</a
+          >
+          <a href="https://t.me/eewqwweee1" class="social">Telegram</a>
+          <a href="https://tiktok.com/@eewqwweee1" class="social">TikTok</a>
+        </div>
+      </div>
+    </footer>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+<script src="product.js"></script>
+</body>
+</html>

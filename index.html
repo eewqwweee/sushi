@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sushi House — Online Store</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <div class="logo">寿</div>
+          <div>
+            <div>Sushi House</div>
+            <div style="font-size: 12px; color: #777; font-weight: 700">
+              Fresh • Fast • Classic
+            </div>
+          </div>
+        </a>
+
+        <nav>
+          <a href="index.html#rolls">Menu</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="location.html">Location</a>
+          <a href="contacts.html">Contacts</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="pill" href="cart.html" aria-label="Open cart">
+            <span style="font-weight: 900; color: var(--red2)">Cart 🛒</span>
+            <span id="cartCount" class="badge">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="container card-surface">
+        <h1>Classic sushi, delivered to your door.</h1>
+        <p>
+          Browse by category below. Click any product to see details and add it
+          to your cart.
+        </p>
+        <div
+          style="display: flex; gap: 10px; flex-wrap: wrap; margin-top: 12px"
+        >
+          <a class="btn btn-primary" href="#rolls">Browse Menu →</a>
+          <a class="btn btn-ghost" href="cart.html">Go to Cart</a>
+        </div>
+      </div>
+    </section>
+
+    <main class="container">
+      <section class="section" id="rolls">
+        <div class="section-head">
+          <div>
+            <h2>Rolls</h2>
+            <small>Classic rolls and signature flavors</small>
+          </div>
+          <button
+            class="btn btn-ghost btn-small"
+            type="button"
+            data-toggle="rolls"
+          >
+            Show more
+          </button>
+        </div>
+        <div class="grid" id="grid-rolls"></div>
+
+        <div class="reveal" id="more-rolls" aria-hidden="true">
+          <div class="grid" id="grid-rolls-more"></div>
+        </div>
+      </section>
+
+      <section class="section" id="nigiri">
+        <div class="section-head">
+          <div>
+            <h2>Nigiri</h2>
+            <small>Simple, elegant, fresh</small>
+          </div>
+          <button
+            class="btn btn-ghost btn-small"
+            type="button"
+            data-toggle="nigiri"
+          >
+            Show more
+          </button>
+        </div>
+        <div class="grid" id="grid-nigiri"></div>
+
+        <div class="reveal" id="more-nigiri" aria-hidden="true">
+          <div class="grid" id="grid-nigiri-more"></div>
+        </div>
+      </section>
+
+      <section class="section" id="sets">
+        <div class="section-head">
+          <div>
+            <h2>Sets</h2>
+            <small>Perfect for sharing (or not)</small>
+          </div>
+          <button
+            class="btn btn-ghost btn-small"
+            type="button"
+            data-toggle="sets"
+          >
+            Show more
+          </button>
+        </div>
+        <div class="grid" id="grid-sets"></div>
+
+        <div class="reveal" id="more-sets" aria-hidden="true">
+          <div class="grid" id="grid-sets-more"></div>
+        </div>
+      </section>
+
+      <section class="section" id="drinks">
+        <div class="section-head">
+          <div>
+            <h2>Drinks</h2>
+            <small>Refresh your meal</small>
+          </div>
+          <button
+            class="btn btn-ghost btn-small"
+            type="button"
+            data-toggle="drinks"
+          >
+            Show more
+          </button>
+        </div>
+        <div class="grid" id="grid-drinks"></div>
+
+        <div class="reveal" id="more-drinks" aria-hidden="true">
+          <div class="grid" id="grid-drinks-more"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Sushi House. All rights reserved.</div>
+        <div class="footer-links">
+          <a href="index.html#rolls">Menu</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contacts.html">Contacts</a>
+          <a href="location.html">Location</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/eewqwweee/" class="social"
+            >Instagram</a
+          >
+          <a href="https://t.me/eewqwweee1" class="social">Telegram</a>
+          <a href="https://tiktok.com/@eewqwweee1" class="social">TikTok</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="products.js"></script>
+    <script src="app.js"></script>
+    <script src="index.js"></script>
+  </body>
+</html>

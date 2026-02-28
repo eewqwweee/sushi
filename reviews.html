@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Reviews — Sushi House</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<header>
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <div class="logo">寿</div>
+      <div>
+        <div>Sushi House</div>
+        <div style="font-size:12px;color:#777;font-weight:700;">Fresh • Fast • Classic</div>
+      </div>
+    </a>
+
+    <nav>
+      <a href="index.html#rolls">Menu</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="location.html">Location</a>
+      <a href="contacts.html">Contacts</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="pill" href="cart.html">
+        <span style="font-weight:900;color:var(--red2);">Cart 🛒</span>
+        <span id="cartCount" class="badge">0</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main class="container" style="padding: 18px 0 28px;">
+  <div class="card-surface">
+    <h2>Customer reviews</h2>
+    <p>What people say about Sushi House.</p>
+
+    <div class="grid" style="margin-top:14px;">
+      <div class="product-card" style="cursor:default;">
+        <div class="product-body">
+          <h3>Anna</h3>
+          <div class="desc">“Super fresh salmon and fast delivery. The small set is perfect for lunch.”</div>
+          <div style="margin-top:8px; font-weight:900; color:var(--red2);">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="product-card" style="cursor:default;">
+        <div class="product-body">
+          <h3>Mark</h3>
+          <div class="desc">“Spicy tuna roll is my favorite. Great balance, not too heavy.”</div>
+          <div style="margin-top:8px; font-weight:900; color:var(--red2);">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="product-card" style="cursor:default;">
+        <div class="product-body">
+          <h3>Julia</h3>
+          <div class="desc">“Clean packaging, everything arrived warm/cold as expected. Will order again.”</div>
+          <div style="margin-top:8px; font-weight:900; color:var(--red2);">★★★★☆</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card-surface" style="background:#fff; position:static; margin-top:14px;">
+      <b>Leave a review</b>
+      <form style="display:grid; gap:10px; margin-top:10px;" onsubmit="event.preventDefault(); alert('Review submitted (demo)'); this.reset();">
+        <div class="field">
+          <label>Your name</label>
+          <input required placeholder="Your name" />
+        </div>
+        <div class="field">
+          <label>Your review</label>
+          <textarea required rows="4" style="border:1px solid rgba(240,202,202,.95); border-radius:14px; padding:10px 12px; outline:none;" placeholder="Write your review..."></textarea>
+        </div>
+        <button class="btn btn-primary" type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+</main>
+
+<footer>
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Sushi House. All rights reserved.</div>
+        <div class="footer-links">
+          <a href="index.html#rolls">Menu</a>
+          <a href="reviews.html">Reviews</a>
+          <a href="contacts.html">Contacts</a>
+          <a href="location.html">Location</a>
+          <a href="cart.html">Cart</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/eewqwweee/" class="social"
+            >Instagram</a
+          >
+          <a href="https://t.me/eewqwweee1" class="social">Telegram</a>
+          <a href="https://tiktok.com/@eewqwweee1" class="social">TikTok</a>
+        </div>
+      </div>
+    </footer>
+
+<script src="products.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
